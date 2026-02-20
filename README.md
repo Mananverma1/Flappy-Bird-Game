@@ -1,6 +1,7 @@
  # 🐦 Flappy Bird — Colorful Edition
 
-**Author:** ML Tutorial
+**Author:** Manan Verma
+
 **Project Type:** Game Development — Python / Pygame
 
 ## About
